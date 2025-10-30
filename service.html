@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+
+            />
+              <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Great+Vibes&family=Imperial+Script&family=Italianno&family=Lobster&family=Luxurious+Script&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+         
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+        
+    </head>
+
+    <body>
+       
+
+
+<style>
+  
+                 .hero-section{
+            background: url(./imges/about-pic-1.avif) no-repeat center center/cover;
+            /* min-height: 70vh; */
+
+            position: relative;
+             /* display: flex; */
+             justify-content: center;
+  align-items: center;
+        }
+        .hero-section:before{
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            content: "";
+            background-color: rgba(0, 0, 0, 0.781);
+        }
+        .hero-section .text h2{
+ font-family: "Outfit", sans-serif;
+
+ font-style: normal;
+
+  
+        }
+        .hero-section .text{
+            color: white;
+        }
+        .hero-section .text p{
+            font-weight: 700;
+            /* width: 550px; */
+
+            font-size: 16px ;
+            
+        }
+
+        .hero-section .text button{
+         background-color: brown;
+         color: white;
+         padding: 5px 10px;
+         border: none;
+
+        }
+         .hero-section .text button:hover{
+         background-color: white;
+         color: brown;
+         padding: 5px 10px;
+         transition: all 1.3s;
+         font-family: "Outfit", sans-serif;
+
+ font-style: normal;
+        }
+         .hero-section .container{
+            position: relative;
+            z-index: 2;
+        }
+                .navbar{
+            background-color: white;
+        }
+        .navbar .nav-link{
+            color: brown !important;
+             font-weight: 700;
+             font-family: "Outfit", sans-serif;
+
+ font-style: normal;
+ font-size: 18px !important;
+        }
+        .navbar .btn{
+            font-weight: 700;
+             font-family: "Outfit", sans-serif;
+
+ font-style: normal;
+        }
+        .navbar .navbar-brand{
+             font-family: "Outfit", sans-serif;
+font-weight: 700;
+font-size: 30px !important;
+font-style: normal;
+        }
+        .navbar .nav-link:hover{
+          border-bottom: 2px solid brown !important;
+        }
+         .service-card .card p,h5{
+             font-family: "Outfit", sans-serif;
+font-weight: 700;
+
+font-style: normal;
+         }
+         .service-card .card:hover{
+            background-color: brown;
+            transition: all 1.3s;
+            color: white;
+         }
+           .service-card .card p{
+             font-family: "Outfit", sans-serif;
+font-weight: 500;
+
+font-style: normal;
+         }
+         footer {
+             font-family: "Outfit", sans-serif;
+font-weight: 500;
+
+font-style: normal;
+         }
+</style>
+
+
+
+       <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Food <span style="color: brown;">In</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="./about.html">About</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active" href="./service.html">Service</a>
+        </li>
+        
+         <li class="nav-item">
+          <a class="nav-link active" href="./contect.html">Contect</a>
+        </li>
+        
+        
+      </ul>
+      <form class="d-flex">
+          <button class="btn btn-outline-danger me-2 " type="submit">Sign Up</button>
+          <button class="btn btn-outline-danger " type="submit">Sign Up</button>
+        
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<section class="hero-section py-5" data-aos="fade-up" data-aos-delay="700">
+  <div class="container">
+    <div class="row  ">
+      <div class="col-lg-7 col-md-12 col-sm-12  align-items-center  justify-contect-center mx-auto  text-center">
+        <div class="text ">
+          <h2 class="fw-bold display-5 mb-3">Service</h2>
+          <p class="mb-3 ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam assumenda ab deleniti ad veritatis dignissimos corrupti quis similique nihil repellat accusamus placeat laborum, officia alias exercitationem. Debitis ipsa quo vero. lorem</p>
+          
+        </div>
+      </div>
+
+      
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Service Section -->
+<section class="py-5 service-card " data-aos="fade-up" data-aos-delay="700">
+  <div class="container">
+    
+    <div class="row g-4">
+
+      <!-- Service Card 1 -->
+      <div class="col-md-6 col-lg-3 col-sm-6">
+        <div class="card h-100 text-center shadow-sm border-0 p-3">
+          <div class="card-body">
+            <i class="fas fa-utensils fa-3x text-danger mb-3"></i>
+            <h5 class="card-title">Delicious Meals</h5>
+            <p class="card-text">Freshly prepared meals made with love and finest ingredients.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service Card 2 -->
+      <div class="col-md-6 col-lg-3 col-sm-6">
+        <div class="card h-100 text-center shadow-sm border-0 p-3">
+          <div class="card-body">
+            <i class="fas fa-motorcycle fa-3x text-danger mb-3"></i>
+            <h5 class="card-title">Fast Delivery</h5>
+            <p class="card-text">Hot and fast delivery right at your doorstep, always on time.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service Card 3 -->
+      <div class="col-md-6 col-lg-3 col-sm-6">
+        <div class="card h-100 text-center shadow-sm border-0 p-3">
+          <div class="card-body">
+            <i class="fas fa-seedling fa-3x text-danger mb-3"></i>
+            <h5 class="card-title">Organic Ingredients</h5>
+            <p class="card-text">We use organic and locally sourced ingredients for better taste & health.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service Card 4 -->
+      <div class="col-md-6 col-lg-3 col-sm-6">
+        <div class="card h-100 text-center shadow-sm border-0 p-3">
+          <div class="card-body">
+            <i class="fas fa-star fa-3x text-danger mb-3"></i>
+            <h5 class="card-title">Top Rated</h5>
+            <p class="card-text">Loved by thousands of customers — check our 5-star reviews!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service Card 5 -->
+<div class="col-md-6 col-lg-3 col-sm-6">
+  <div class="card h-100 text-center shadow-sm border-0 p-3">
+    <div class="card-body">
+      <i class="fas fa-calendar-check fa-3x text-danger mb-3"></i>
+      <h5 class="card-title">Pre-Order Available</h5>
+      <p class="card-text">Book your meals in advance and get them delivered at your preferred time.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Service Card 6 -->
+<div class="col-md-6 col-lg-3 col-sm-6">
+  <div class="card h-100 text-center shadow-sm border-0 p-3">
+    <div class="card-body">
+      <i class="fas fa-birthday-cake fa-3x text-danger mb-3"></i>
+      <h5 class="card-title">Event Catering</h5>
+      <p class="card-text">Special food packages for birthdays, weddings, and corporate events.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Service Card 7 -->
+<div class="col-md-6 col-lg-3 col-sm-6">
+  <div class="card h-100 text-center shadow-sm border-0 p-3">
+    <div class="card-body">
+      <i class="fas fa-leaf fa-3x text-danger mb-3"></i>
+      <h5 class="card-title">Vegan Options</h5>
+      <p class="card-text">Tasty and healthy vegan dishes for plant-based food lovers.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Service Card 8 -->
+<div class="col-md-6 col-lg-3 col-sm-6">
+  <div class="card h-100 text-center shadow-sm border-0 p-3">
+    <div class="card-body">
+      <i class="fas fa-headset fa-3x text-danger mb-3"></i>
+      <h5 class="card-title">24/7 Support</h5>
+      <p class="card-text">Got questions or complaints? Our support team is here anytime.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Service Card 9 -->
+<div class="col-md-6 col-lg-3 col-sm-6">
+  <div class="card h-100 text-center shadow-sm border-0 p-3">
+    <div class="card-body">
+      <i class="fas fa-wallet fa-3x text-danger mb-3"></i>
+      <h5 class="card-title">Affordable Prices</h5>
+      <p class="card-text">Premium quality food at pocket-friendly prices for everyone.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Service Card 10 -->
+<div class="col-md-6 col-lg-3 col-sm-6">
+  <div class="card h-100 text-center shadow-sm border-0 p-3">
+    <div class="card-body">
+      <i class="fas fa-child fa-3x text-danger mb-3"></i>
+      <h5 class="card-title">Kid-Friendly Meals</h5>
+      <p class="card-text">Tasty, nutritious, and fun meals your kids will absolutely love!</p>
+    </div>
+  </div>
+</div>
+
+<!-- Service Card 11 -->
+<div class="col-md-6 col-lg-3 col-sm-6">
+  <div class="card h-100 text-center shadow-sm border-0 p-3">
+    <div class="card-body">
+      <i class="fas fa-clock fa-3x text-danger mb-3"></i>
+      <h5 class="card-title">Open Late</h5>
+      <p class="card-text">Craving food late at night? We’re open till midnight every day.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Service Card 12 -->
+<div class="col-md-6 col-lg-3 col-sm-6">
+  <div class="card h-100 text-center shadow-sm border-0 p-3">
+    <div class="card-body">
+      <i class="fas fa-box fa-3x text-danger mb-3"></i>
+      <h5 class="card-title">Takeaway Available</h5>
+      <p class="card-text">Pick up your favorite meals from our outlet at your convenience.</p>
+    </div>
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</section>
+
+ <footer class="bg-dark text-white py-5" >
+    <div class="container">
+        <div class="row g-4">
+            <!-- Company Info -->
+            <div class="col-lg-4 col-md-6">
+                <h5 class="fw-bold mb-4 text-warning">FoodExpress</h5>
+                <p class="mb-3">Delivering delicious meals to your doorstep since 2010. We take pride in our quality and service.</p>
+                <div class="social-icons mb-4">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+                <h5 class="fw-bold mb-4">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">Home</a></li>
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">About Us</a></li>
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">Services</a></li>
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">Menu</a></li>
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-4">Contact Us</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-3">
+                        <i class="fas fa-map-marker-alt me-2 text-warning"></i>
+                        <span>123 Food Street, Mumbai, India 400001</span>
+                    </li>
+                    <li class="mb-3">
+                        <i class="fas fa-phone-alt me-2 text-warning"></i>
+                        <span>+91 98765 43210</span>
+                    </li>
+                    <li class="mb-3">
+                        <i class="fas fa-envelope me-2 text-warning"></i>
+                        <span>contact@foodexpress.com</span>
+                    </li>
+                    <li class="mb-3">
+                        <i class="fas fa-clock me-2 text-warning"></i>
+                        <span>Mon-Sun: 8:00 AM - 10:00 PM</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-4">Newsletter</h5>
+                <p>Subscribe to get updates on special offers and discounts</p>
+                <form class="mb-3">
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Your Email">
+                        <button class="btn btn-warning" type="submit">Subscribe</button>
+                    </div>
+                </form>
+                
+            </div>
+        </div>
+
+        <hr class="my-5 bg-secondary">
+
+        
+            
+           
+        
+    </div>
+</footer>
+
+<!-- Font Awesome CDN (for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+
+
+
+   <!-- Bootstrap JavaScript Libraries -->
+       <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+
+        <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  
+        <script>
+          AOS.init({
+    duration: 1000, 
+    once: true
+  });
+        </script>
+    </body>
+</html>
